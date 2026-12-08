@@ -1,0 +1,4602 @@
+[
+  {
+    "question_id": "ch00_s01",
+    "chapter_id": "ch00",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch00_m01",
+    "chapter_id": "ch00",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch00_s02",
+    "chapter_id": "ch00",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch00_m02",
+    "chapter_id": "ch00",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch00_m03",
+    "chapter_id": "ch00",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch00_m04",
+    "chapter_id": "ch00",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch00_m05",
+    "chapter_id": "ch00",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_s01",
+    "chapter_id": "ch01",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_s02",
+    "chapter_id": "ch01",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_s03",
+    "chapter_id": "ch01",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_s04",
+    "chapter_id": "ch01",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_s05",
+    "chapter_id": "ch01",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_s06",
+    "chapter_id": "ch01",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_s07",
+    "chapter_id": "ch01",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_s08",
+    "chapter_id": "ch01",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_m01",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_m02",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_m03",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_m04",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "AB",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch01_m05",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "CD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch01_m06",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_m07",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch01_m08",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "BC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch01_m09",
+    "chapter_id": "ch01",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_s01",
+    "chapter_id": "ch02",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_s02",
+    "chapter_id": "ch02",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_s03",
+    "chapter_id": "ch02",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_s04",
+    "chapter_id": "ch02",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_s05",
+    "chapter_id": "ch02",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_s06",
+    "chapter_id": "ch02",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_s07",
+    "chapter_id": "ch02",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m01",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m02",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m03",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m04",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m05",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m06",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch02_m07",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m08",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m09",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m10",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m11",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m12",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m13",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m14",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m15",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch02_m16",
+    "chapter_id": "ch02",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_s01",
+    "chapter_id": "ch03",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_m01",
+    "chapter_id": "ch03",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_s02",
+    "chapter_id": "ch03",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_m02",
+    "chapter_id": "ch03",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_m03",
+    "chapter_id": "ch03",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_m04",
+    "chapter_id": "ch03",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_m05",
+    "chapter_id": "ch03",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_s03",
+    "chapter_id": "ch03",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch03_m06",
+    "chapter_id": "ch03",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch03_s04",
+    "chapter_id": "ch03",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_m07",
+    "chapter_id": "ch03",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_m08",
+    "chapter_id": "ch03",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch03_s05",
+    "chapter_id": "ch03",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch04_s01",
+    "chapter_id": "ch04",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch04_m01",
+    "chapter_id": "ch04",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch04_m02",
+    "chapter_id": "ch04",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch04_m03",
+    "chapter_id": "ch04",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch04_m04",
+    "chapter_id": "ch04",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_s01",
+    "chapter_id": "ch05",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_s02",
+    "chapter_id": "ch05",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m01",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch05_m02",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m03",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch05_s03",
+    "chapter_id": "ch05",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch05_s04",
+    "chapter_id": "ch05",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m04",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "AD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m05",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_s05",
+    "chapter_id": "ch05",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch05_s06",
+    "chapter_id": "ch05",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m06",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_s07",
+    "chapter_id": "ch05",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m07",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch05_m08",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m09",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m10",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m11",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch05_s08",
+    "chapter_id": "ch05",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch05_m12",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m13",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch05_m14",
+    "chapter_id": "ch05",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m01",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s01",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s02",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m02",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s03",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m03",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s04",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s05",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s06",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s07",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s08",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m04",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s09",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s10",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s11",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s12",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s13",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s14",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s15",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s16",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s17",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s18",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s19",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s20",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s21",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s22",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s23",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s24",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s25",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s26",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s27",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s28",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s29",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s30",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s31",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s32",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s33",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s34",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s35",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s36",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s37",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s38",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s39",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s40",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s41",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s42",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s43",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s44",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s45",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s46",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s47",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s48",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_s49",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_s50",
+    "chapter_id": "ch06",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m05",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_m06",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m07",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m08",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m09",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m10",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m11",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m12",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m13",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "AB",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m14",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "AB",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_m15",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m16",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m17",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m18",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m19",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m20",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_m21",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m22",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m23",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m24",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m25",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m26",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m27",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m28",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m29",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m30",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m31",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m32",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m33",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m34",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m35",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m36",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m37",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch06_m38",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m39",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m40",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m41",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m42",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m43",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch06_m44",
+    "chapter_id": "ch06",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch07_m01",
+    "chapter_id": "ch07",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch07_s01",
+    "chapter_id": "ch07",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch07_s02",
+    "chapter_id": "ch07",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch07_m02",
+    "chapter_id": "ch07",
+    "type": "multi",
+    "user_selected": "",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch07_m03",
+    "chapter_id": "ch07",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s01",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s02",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s03",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s04",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s05",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s06",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s07",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s08",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s09",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s10",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s11",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s12",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s13",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s14",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_s15",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s16",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s17",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s18",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s19",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_s20",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s21",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s22",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_s23",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s24",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s25",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s26",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_s27",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m01",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m02",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m03",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m04",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m05",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m06",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m07",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m08",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m09",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m10",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m11",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m12",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m13",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m14",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m15",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m16",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m17",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m18",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m19",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m20",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m21",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m22",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m23",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m24",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m25",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m26",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m27",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m28",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m29",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m30",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m31",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m32",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m33",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "AD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m34",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m35",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m36",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m37",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m38",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m39",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m40",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch08_m41",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch08_m42",
+    "chapter_id": "ch08",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s01",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s02",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s03",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_s04",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s05",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s06",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s07",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s08",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s09",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s10",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s11",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s12",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s13",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s14",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s15",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s16",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s17",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s18",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s19",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s20",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s21",
+    "chapter_id": "ch09",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_s22",
+    "chapter_id": "ch08",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m01",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m02",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m03",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "CD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m04",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m05",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m06",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "AB",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m07",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m08",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m09",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m10",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m11",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m12",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m13",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m14",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m15",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m16",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m17",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch09_m18",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m19",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch09_m20",
+    "chapter_id": "ch09",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s01",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s02",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s03",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s04",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s05",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s06",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s07",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s08",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s09",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s10",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s11",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch10_s12",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s13",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch10_s14",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s15",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s16",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch10_s17",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_s18",
+    "chapter_id": "ch10",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m01",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m02",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m03",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m04",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m05",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "CD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m06",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch10_m07",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m08",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch10_m09",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m10",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "CD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m11",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m12",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m13",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m14",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m15",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m16",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m17",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m18",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m19",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m20",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch10_m21",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m22",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m23",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m24",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m25",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m26",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch10_m27",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch10_m28",
+    "chapter_id": "ch10",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch11_s01",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch11_s02",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch11_s03",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s04",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s05",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s06",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch11_s07",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s08",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s09",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s10",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s11",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s12",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch11_s13",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s14",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_s15",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch11_s16",
+    "chapter_id": "ch11",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m01",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m02",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "AD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m03",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch11_m04",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m05",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m06",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m07",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m08",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m09",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m10",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m11",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch11_m12",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m13",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m14",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch11_m15",
+    "chapter_id": "ch11",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s01",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s02",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s03",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch12_s04",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s05",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s06",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s07",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s08",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s09",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s10",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_s11",
+    "chapter_id": "ch12",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m01",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch12_m02",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "AB",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch12_m03",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m04",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m05",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m06",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m07",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m08",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "CD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m09",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "AB",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m10",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m11",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch12_m12",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m13",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch12_m14",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m15",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m16",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m17",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m18",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m19",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch12_m20",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch12_m21",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m22",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m23",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch12_m24",
+    "chapter_id": "ch12",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_s01",
+    "chapter_id": "ch13",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_s02",
+    "chapter_id": "ch13",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_s03",
+    "chapter_id": "ch13",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch13_s04",
+    "chapter_id": "ch13",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_s05",
+    "chapter_id": "ch13",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_s06",
+    "chapter_id": "ch13",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_m01",
+    "chapter_id": "ch13",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_m02",
+    "chapter_id": "ch13",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_m03",
+    "chapter_id": "ch13",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch13_m04",
+    "chapter_id": "ch13",
+    "type": "multi",
+    "user_selected": "BC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch14_s01",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch14_s02",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s03",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s04",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s05",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s06",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch14_s07",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s08",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s09",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s10",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s11",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s12",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s13",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s14",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s15",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_s16",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch14_s17",
+    "chapter_id": "ch14",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m01",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m02",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m03",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m04",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m05",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m06",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m07",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m08",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m09",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch14_m10",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m11",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m12",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m13",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch14_m14",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch14_m15",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch14_m16",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m17",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m18",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m19",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m20",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m21",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch14_m22",
+    "chapter_id": "ch14",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s01",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s02",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s03",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s04",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s05",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s06",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s07",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s08",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s09",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_s10",
+    "chapter_id": "ch15",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m01",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m02",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch15_m03",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m04",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m05",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch15_m06",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "AB",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m07",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch15_m08",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m09",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m10",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m11",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "BCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m12",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch15_m13",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch15_m14",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch15_m15",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "AB",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch15_m16",
+    "chapter_id": "ch15",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s01",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s02",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s03",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s04",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_s05",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s06",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_s07",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s08",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_s09",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s10",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s11",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s12",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s13",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s14",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_s15",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s16",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s17",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s18",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_s19",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s20",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_s21",
+    "chapter_id": "ch16",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m01",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m02",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m03",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m04",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m05",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m06",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m07",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m08",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m09",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m10",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m11",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m12",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m13",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m14",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m15",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m16",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "BD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m17",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m18",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m19",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m20",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m21",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m22",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m23",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "AC",
+    "is_correct": true,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m24",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m25",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m26",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch16_m27",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch16_m28",
+    "chapter_id": "ch16",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s01",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s02",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s03",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_s04",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s05",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s06",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s07",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s08",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s09",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s10",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_s11",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s12",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s13",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s14",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s15",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_s16",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "D",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s17",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s18",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_s19",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s20",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s21",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "C",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s22",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_s23",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "B",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_s24",
+    "chapter_id": "ch17",
+    "type": "single",
+    "user_selected": "A",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m01",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "BC",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m02",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m03",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ACD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m04",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_m05",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "BC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_m06",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m07",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m08",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_m09",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_m10",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m11",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABC",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_m12",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_m13",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m14",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m15",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABCD",
+    "is_correct": true,
+    "was_wrong_platform": false
+  },
+  {
+    "question_id": "ch17_m16",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_m17",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "ABD",
+    "is_correct": false,
+    "was_wrong_platform": true
+  },
+  {
+    "question_id": "ch17_m18",
+    "chapter_id": "ch17",
+    "type": "multi",
+    "user_selected": "C",
+    "is_correct": false,
+    "was_wrong_platform": true
+  }
+]

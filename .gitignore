@@ -1,0 +1,7 @@
+node_modules/
+server/data/*.db
+server/data/*.db-journal
+__pycache__/
+*.pyc
+.DS_Store
+.env
