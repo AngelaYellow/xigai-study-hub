@@ -42,7 +42,7 @@ export async function flushOfflineQueue(): Promise<number> {
   let flushed = 0;
   for (const item of items) {
     try {
-      await fetchJson('/api/attempts', {
+      await fetchJson('api/attempts', {
         method: 'POST',
         body: JSON.stringify(item),
       });
@@ -61,18 +61,18 @@ export async function flushOfflineQueue(): Promise<number> {
 
 export async function getOverview(): Promise<OverviewResponse> {
   await flushOfflineQueue().catch(() => 0);
-  return fetchJson<OverviewResponse>('/api/overview');
+  return fetchJson<OverviewResponse>('api/overview');
 }
 
 export async function getChapterDetail(chapterId: string): Promise<ChapterDetail> {
-  return fetchJson<ChapterDetail>(`/api/chapters/${chapterId}`);
+  return fetchJson<ChapterDetail>(`api/chapters/${chapterId}`);
 }
 
 export async function submitAttempt(
   payload: AttemptRequest
 ): Promise<{ ok: boolean; synced: boolean; progress?: QuestionProgress }> {
   try {
-    const res = await fetchJson<{ ok: boolean; progress: QuestionProgress }>('/api/attempts', {
+    const res = await fetchJson<{ ok: boolean; progress: QuestionProgress }>('api/attempts', {
       method: 'POST',
       body: JSON.stringify(payload),
     });
@@ -94,7 +94,7 @@ export async function toggleStar(payload: {
   node_id: string;
   starred: boolean;
 }): Promise<{ ok: boolean; starred: boolean }> {
-  return fetchJson('/api/star', {
+  return fetchJson('api/star', {
     method: 'POST',
     body: JSON.stringify(payload),
   });
@@ -104,7 +104,7 @@ export async function saveNodeState(
   nodeId: string,
   payload: { chapter_id: string; cloze_mastered: number; user_note: string }
 ): Promise<{ ok: boolean; state: NodeStudyState }> {
-  return fetchJson(`/api/nodes/${nodeId}/state`, {
+  return fetchJson(`api/nodes/${nodeId}/state`, {
     method: 'POST',
     body: JSON.stringify(payload),
   });
@@ -121,14 +121,14 @@ export async function saveMockExam(payload: {
   breakdown: Record<string, { total: number; correct: number }>;
   wrong_ids: string[];
 }): Promise<{ ok: boolean; id: number; created_at: string }> {
-  return fetchJson('/api/mock-exams', {
+  return fetchJson('api/mock-exams', {
     method: 'POST',
     body: JSON.stringify(payload),
   });
 }
 
 export async function getErrata(): Promise<{ total: number; items: ErrataItem[] }> {
-  return fetchJson('/api/errata');
+  return fetchJson('api/errata');
 }
 
 export interface FullBankResponse {
@@ -139,5 +139,5 @@ export interface FullBankResponse {
 }
 
 export async function getFullBank(): Promise<FullBankResponse> {
-  return fetchJson<FullBankResponse>('/api/full-bank');
+  return fetchJson<FullBankResponse>('api/full-bank');
 }
