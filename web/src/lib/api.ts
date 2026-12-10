@@ -5,6 +5,7 @@ import type {
   OverviewResponse,
   QuestionProgress,
   QuestionType,
+  StudyBookmark,
   StudyQuestion,
 } from '../types';
 
@@ -140,4 +141,47 @@ export interface FullBankResponse {
 
 export async function getFullBank(): Promise<FullBankResponse> {
   return fetchJson<FullBankResponse>('api/full-bank');
+}
+
+const BOOKMARK_LOCAL_KEY = 'xigai_study_bookmark_v1';
+
+export function readLocalBookmark(): StudyBookmark | null {
+  try {
+    const raw = localStorage.getItem(BOOKMARK_LOCAL_KEY);
+    return raw ? (JSON.parse(raw) as StudyBookmark) : null;
+  } catch {
+    return null;
+  }
+}
+
+export async function saveBookmark(payload: {
+  tab: 'study' | 'practice';
+  chapter_id: string;
+  chapter_title: string;
+  view_mode: 'overview' | 'node';
+  node_id: string;
+  node_title: string;
+}): Promise<StudyBookmark> {
+  const optimistic: StudyBookmark = {
+    ...payload,
+    updated_at: new Date().toISOString(),
+  };
+  try {
+    localStorage.setItem(BOOKMARK_LOCAL_KEY, JSON.stringify(optimistic));
+  } catch {
+    // ignore
+  }
+  try {
+    const res = await fetchJson<{ ok: boolean; bookmark: StudyBookmark }>('api/bookmark', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+    if (res.bookmark) {
+      localStorage.setItem(BOOKMARK_LOCAL_KEY, JSON.stringify(res.bookmark));
+      return res.bookmark;
+    }
+  } catch {
+    // offline fallback
+  }
+  return optimistic;
 }

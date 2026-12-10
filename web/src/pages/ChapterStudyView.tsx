@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
+  Bookmark,
+  BookmarkCheck,
   BookOpen,
   CheckCircle2,
   ClipboardCheck,
@@ -13,7 +15,7 @@ import {
   PlayCircle,
   Scale,
 } from 'lucide-react';
-import type { ChapterDetail, KnowledgeNode, QuestionProgress, StudyQuestion } from '../types';
+import type { ChapterDetail, KnowledgeNode, QuestionProgress, StudyBookmark, StudyQuestion } from '../types';
 import { ClozeText } from '../components/ClozeText';
 import { MindMapCanvas, type MindMapBranch } from '../components/MindMapCanvas';
 import { QuestionCard } from '../components/QuestionCard';
@@ -22,6 +24,15 @@ import { saveNodeState } from '../lib/api';
 interface ChapterStudyViewProps {
   chapter: ChapterDetail;
   focusNodeId?: string | null;
+  bookmark: StudyBookmark | null;
+  onSaveBookmark: (payload: {
+    tab: 'study' | 'practice';
+    chapter_id: string;
+    chapter_title: string;
+    view_mode: 'overview' | 'node';
+    node_id: string;
+    node_title: string;
+  }) => void;
   onStartChapterPractice: (filter?: 'all' | 'weak' | 'tf' | 'multi') => void;
   onStartMockExam: () => void;
   onProgressUpdated: (qId: string, progress: QuestionProgress) => void;
@@ -31,6 +42,8 @@ interface ChapterStudyViewProps {
 export function ChapterStudyView({
   chapter,
   focusNodeId,
+  bookmark,
+  onSaveBookmark,
   onStartChapterPractice,
   onStartMockExam,
   onProgressUpdated,
@@ -111,6 +124,16 @@ export function ChapterStudyView({
 
   const handleSetNodeMastery = async (node: KnowledgeNode, level: number) => {
     onNodeStateUpdated(node.node_id, level, node.study_state.user_note);
+    if (level > 0) {
+      onSaveBookmark({
+        tab: 'study',
+        chapter_id: chapter.chapter_id,
+        chapter_title: chapter.title,
+        view_mode: 'node',
+        node_id: node.node_id,
+        node_title: node.subsection_title,
+      });
+    }
     await saveNodeState(node.node_id, {
       chapter_id: chapter.chapter_id,
       cloze_mastered: level,
@@ -119,6 +142,23 @@ export function ChapterStudyView({
   };
 
   const activeNode = chapter.knowledge_nodes[activeNodeIdx];
+  const isCurrentBookmarked = Boolean(
+    bookmark &&
+      bookmark.chapter_id === chapter.chapter_id &&
+      bookmark.view_mode === viewMode &&
+      (viewMode === 'overview' || bookmark.node_id === activeNode?.node_id)
+  );
+
+  const handlePinHere = () => {
+    onSaveBookmark({
+      tab: 'study',
+      chapter_id: chapter.chapter_id,
+      chapter_title: chapter.title,
+      view_mode: viewMode,
+      node_id: viewMode === 'node' && activeNode ? activeNode.node_id : '',
+      node_title: viewMode === 'node' && activeNode ? activeNode.subsection_title : '',
+    });
+  };
   const activeNodeQs = activeNode ? questionsByNode[activeNode.node_id] || [] : [];
   const singles = activeNodeQs.filter((q) => q.type === 'single');
   const multis = activeNodeQs.filter((q) => q.type === 'multi');
@@ -225,21 +265,47 @@ export function ChapterStudyView({
             </button>
           </div>
 
-          {viewMode === 'node' && (
+          <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              onClick={() => setClozeMode((v) => !v)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium cursor-pointer transition-colors"
+              onClick={handlePinHere}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer transition-colors"
               style={{
-                backgroundColor: clozeMode ? 'var(--highlight-red)' : 'var(--bg-surface)',
-                color: clozeMode ? '#FFFFFF' : 'var(--ink)',
-                border: `1px solid ${clozeMode ? 'var(--highlight-red)' : 'var(--border-strong)'}`,
+                backgroundColor: isCurrentBookmarked ? 'var(--success-soft)' : 'var(--bg-surface)',
+                color: isCurrentBookmarked ? 'var(--success)' : 'var(--accent)',
+                border: `1px solid ${isCurrentBookmarked ? 'var(--success)' : 'var(--accent)'}`,
               }}
+              title="把当前章/目记为上次学习位置，下次一键直达"
             >
-              {clozeMode ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-              {clozeMode ? '挖空背诵中（点红框核对）' : '开启红字挖空背诵'}
+              {isCurrentBookmarked ? (
+                <>
+                  <BookmarkCheck className="w-3.5 h-3.5" />
+                  已标记：上次停在这里
+                </>
+              ) : (
+                <>
+                  <Bookmark className="w-3.5 h-3.5" />
+                  标记学到这里
+                </>
+              )}
             </button>
-          )}
+
+            {viewMode === 'node' && (
+              <button
+                type="button"
+                onClick={() => setClozeMode((v) => !v)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium cursor-pointer transition-colors"
+                style={{
+                  backgroundColor: clozeMode ? 'var(--highlight-red)' : 'var(--bg-surface)',
+                  color: clozeMode ? '#FFFFFF' : 'var(--ink)',
+                  border: `1px solid ${clozeMode ? 'var(--highlight-red)' : 'var(--border-strong)'}`,
+                }}
+              >
+                {clozeMode ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
+                {clozeMode ? '挖空背诵中（点红框核对）' : '开启红字挖空背诵'}
+              </button>
+            )}
+          </div>
         </div>
       </header>
 
