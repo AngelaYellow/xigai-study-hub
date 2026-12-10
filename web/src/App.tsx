@@ -30,6 +30,7 @@ export default function App() {
 
   const [overview, setOverview] = useState<OverviewResponse | null>(null);
   const [chapter, setChapter] = useState<ChapterDetail | null>(null);
+  const [chapterCache, setChapterCache] = useState<Record<string, ChapterDetail>>({});
   const [fullBank, setFullBank] = useState<FullBankResponse | null>(null);
   const [errata, setErrata] = useState<ErrataItem[]>([]);
   const [loading, setLoading] = useState(true);
@@ -40,30 +41,57 @@ export default function App() {
     localStorage.setItem('xigai_theme', dark ? 'dark' : 'light');
   }, [dark]);
 
-  const loadData = useCallback(async (cid: string) => {
+  // Initial fast boot: only block on overview + first chapter; load errata & fullBank lazily in background
+  const loadInitial = useCallback(async (cid: string) => {
     setLoading(true);
     setError(null);
     try {
-      const [ov, ch, er, fb] = await Promise.all([
-        getOverview(),
-        getChapterDetail(cid),
-        getErrata(),
-        getFullBank(),
-      ]);
+      const [ov, ch] = await Promise.all([getOverview(), getChapterDetail(cid)]);
       setOverview(ov);
       setChapter(ch);
-      setErrata(er.items);
-      setFullBank(fb);
+      setChapterCache((prev) => ({ ...prev, [cid]: ch }));
+      setLoading(false);
+
+      // Non-blocking background prefetch of errata + fullBank
+      getErrata().then((er) => setErrata(er.items)).catch(() => {});
+      getFullBank().then(setFullBank).catch(() => {});
     } catch (e) {
       setError(e instanceof Error ? e.message : '加载数据失败，请确认本地后端已启动');
-    } finally {
       setLoading(false);
     }
   }, []);
 
+  const loadData = useCallback(
+    async (cid: string) => {
+      await loadInitial(cid);
+    },
+    [loadInitial]
+  );
+
   useEffect(() => {
-    loadData(activeChapterId);
-  }, [activeChapterId, loadData]);
+    if (!overview) {
+      loadInitial(activeChapterId);
+    } else {
+      const cached = chapterCache[activeChapterId];
+      if (cached) {
+        setChapter(cached);
+        getChapterDetail(activeChapterId)
+          .then((fresh) => {
+            setChapter((cur) => (cur?.chapter_id === activeChapterId ? fresh : cur));
+            setChapterCache((prev) => ({ ...prev, [activeChapterId]: fresh }));
+          })
+          .catch(() => {});
+      } else {
+        getChapterDetail(activeChapterId)
+          .then((ch) => {
+            setChapter(ch);
+            setChapterCache((prev) => ({ ...prev, [activeChapterId]: ch }));
+          })
+          .catch((e) => setError(e instanceof Error ? e.message : '加载章节失败'));
+      }
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeChapterId]);
 
   const handleProgressUpdated = (qId: string, progress: QuestionProgress) => {
     setChapter((prev) => {
